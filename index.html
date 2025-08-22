@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Internship Page</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Internship Program</h1>
+<p class="intro">We are offering exciting internship opportunities for students to enhance their skills and gain real-world experience.</p>
+
+<div class="container">
+
+    <div class="card">
+        <h2>💻 Web Development Internship</h2>
+        <ul>
+            <li>Duration: 3 Months</li>
+            <li>Location: Remote</li>
+            <li>Skills: HTML, CSS, JavaScript</li>
+            <li>Start date: 27/07/2025</li>
+        </ul>
+        <button onclick="openForm('Web Development Internship')">Apply Now</button>
+    </div>
+
+    <div class="card">
+        <h2>📱 App Development Internship</h2>
+        <ul>
+            <li>Duration: 3 Months</li>
+            <li>Location: Remote</li>
+            <li>Skills: Java/Kotlin or Flutter</li>
+            <li>Start date: 27/07/2025</li>
+        </ul>
+        <button onclick="openForm('App Development Internship')">Apply Now</button>
+    </div>
+
+    <div class="card">
+        <h2>🐍 Python Programming Internship</h2>
+        <ul>
+            <li>Duration: 3 Months</li>
+            <li>Location: Remote</li>
+            <li>Skills: Python basics, OOP, File Handling, NumPy</li>
+            <li>Start date: 27/07/2025</li>
+        </ul>
+        <button onclick="openForm('Python Programming Internship')">Apply Now</button>
+    </div>
+
+    <div class="card">
+        <h2>☕ Java Programming Internship</h2>
+        <ul>
+            <li>Duration: 3 Months</li>
+            <li>Location: Remote</li>
+            <li>Skills: Core Java, Collections, Exception Handling, SQL</li>
+            <li>Start date: 27/07/2025</li>
+        </ul>
+        <button onclick="openForm('Java Programming Internship')">Apply Now</button>
+    </div>
+    
+    <div class="card">
+    <h2>📊 Data Science Internship</h2>
+    <ul>
+        <li>Duration: 3 Months</li>
+        <li>Location: Remote</li>
+        <li>Skills: Python, Pandas, Machine Learning</li>
+        <li>Start date: 27/07/2025</li>
+    </ul>
+    <button onclick="openForm('Data Science Internship')">Apply Now</button>
+    </div>
+
+    <div class="card">
+    <h2>☁️ Cloud Computing Internship</h2>
+    <ul>
+        <li>Duration: 3 Months</li>
+        <li>Location: Remote</li>
+        <li>Skills: AWS/Azure/GCP basics, Linux, Networking, Docker, CI/CD</li>
+        <li>Start date: 27/07/2025</li>
+    </ul>
+    <button onclick="openForm('Cloud Computing Internship')">Apply Now</button>
+    </div>
+
+
+</div>
+
+<!-- Popup Form -->
+<div id="applyForm" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeForm()">&times;</span>
+        <h2 id="formTitle">Apply for Internship</h2>
+        <form>
+            <label>Full Name:</label>
+            <input type="text" required>
+            
+            <label>Email:</label>
+            <input type="email" required>
+            
+            <label>Phone Number:</label>
+            <input type="tel" required>
+            
+            <label>Why do you want this internship?</label>
+            <textarea rows="3" required></textarea>
+            
+            <button type="submit">Submit Application</button>
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
